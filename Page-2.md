@@ -1,6 +1,6 @@
 ## Types of window.
 
-There is 7 types of window:
+-There is 7 types of window from it:
 
 Early versions (Windows NT 3.1/3.5/3.51/4.0/2000)
 
