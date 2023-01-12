@@ -1,0 +1,17 @@
+## Types of window.
+
+There is 7 types of window:
+
+Early versions (Windows NT 3.1/3.5/3.51/4.0/2000)
+
+Windows XP.
+
+Windows Vista.
+
+Windows 7.
+
+Windows 8 and 8.1.
+
+Windows 10.
+
+Windows 11.
