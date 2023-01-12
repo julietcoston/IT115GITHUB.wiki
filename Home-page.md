@@ -1,1 +1,0 @@
-# Page to The evolution of window.
