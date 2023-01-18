@@ -6,7 +6,7 @@
 [List of Windows Versions](https://github.com/julietcoston/IT115GITHUB/wiki/List-of-Windows-Versions)
 ***
 
-
+[Applications in Windows](https://github.com/julietcoston/IT115GITHUB/wiki/Feven's-Page#applications-in-windows)
 
 [Homepage](https://github.com/julietcoston/IT115GITHUB/wiki/Homepage-The-Evolution-of-Windows-(Andrea))
 ***
