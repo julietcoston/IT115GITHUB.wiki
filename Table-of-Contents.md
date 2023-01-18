@@ -1,4 +1,4 @@
-[Versions of window operating system](https://github.com/julietcoston/IT115GITHUB/wiki/Feven's-Page#versions-of-windows-operating-system)
+[Versions of windows operating system](https://github.com/julietcoston/IT115GITHUB/wiki/Feven's-Page#versions-of-windows-operating-system)
 ***
 
 [History of Windows](https://github.com/julietcoston/IT115GITHUB/wiki/History-of-Windows)
