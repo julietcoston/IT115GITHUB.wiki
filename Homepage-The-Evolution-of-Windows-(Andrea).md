@@ -1,6 +1,6 @@
 # The Evolution of Windows
 
-This wiki will explain how the evolution of Windows evolved.
+This wiki will go over Operating System Windows evolved.
 
 [Table of Contents](https://github.com/julietcoston/IT115GITHUB/wiki/Table-of-Contents)
 
