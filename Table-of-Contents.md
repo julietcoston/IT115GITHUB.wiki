@@ -12,7 +12,3 @@
 [Homepage](https://github.com/julietcoston/IT115GITHUB/wiki/Homepage-The-Evolution-of-Windows-(Andrea))
 ***
 
-Versions of Operating System
-***
-
-Applications in Windows
