@@ -7,3 +7,9 @@ Windows 2.1 was released in two different versions: Windows/286 and Windows/3
 In addition to full Windows-packages, there were runtime-only versions that shipped with early Windows software from third parties and made it possible to run their Windows software on MS-DOS and without the full Windows feature set.
 
 The early versions of Windows are often thought of as graphical shells, mostly because they ran on top of MS-DOS and use it for file system services. However, even the earliest Windows versions already assumed many typical operating system functions; notably, having their own executable file format and providing their own device drivers (timer, graphics, printer, mouse, keyboard and sound). Unlike MS-DOS, Windows allowed users to execute multiple graphical applications at the same time, through cooperative multitasking. Windows implemented an elaborate, segment-based, software virtual memory scheme, which allows it to run applications larger than available memory: code segments and resources are swapped in and thrown away when memory became scarce; data segments moved in memory when a given application had relinquished processor control.
+
+***
+[Table of Contents](https://github.com/julietcoston/IT115GITHUB/wiki/Table-of-Contents)
+***
+
+[Works Cited](https://github.com/julietcoston/IT115GITHUB/wiki/Works-Cited)
