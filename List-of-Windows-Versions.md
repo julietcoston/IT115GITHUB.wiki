@@ -14,7 +14,7 @@
 * Windows XP (2001)
 * Windows 2000 Server (2003) 
 * Windows XP x64 and Server 2003 x64 Editions (2005)
-* [Windows Fundamentals for Legacy PCs](https://en.wikipedia.org/wiki/Windows_Fundamentals_for_Legacy_PCs) (WinFLP) (2006)
+* Windows Fundamentals for Legacy PCs (WinFLP) (2006)
 * Windows Home Server (code-named Q, Quattro) (2007)
 * Windows Vista (2006)
 * Windows Server 2008 (2008)
