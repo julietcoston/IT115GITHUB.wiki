@@ -73,7 +73,7 @@ Windows 10
 - Included new icons
 - it has the ability to run windows store apps within windows on the desktop rather than in the full screen mode
 
-##Applications in Windows
+## Applications in Windows
 There are different kinds of applications which are available at the Windows sore. They are easy to access them and download them for different usages.
 The following applications are available on Windows:
 - Web browser 
