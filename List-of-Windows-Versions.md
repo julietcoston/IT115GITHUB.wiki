@@ -26,5 +26,6 @@
 * Windows 11 (2021)
 
 [Works Cited](https://github.com/julietcoston/IT115GITHUB/wiki/Works-Cited)
-Table of Contents
+
+[Table of Contents](https://github.com/julietcoston/IT115GITHUB/wiki/Table-of-Contents)
 Homepage
